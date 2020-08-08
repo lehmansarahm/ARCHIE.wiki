@@ -44,10 +44,11 @@ The next step is importing the ARCHIE plugin to Unity and deploying the cloud fu
 # Step 3:  Integrate App with ARCHIE Framework
 The final step incorporates your application into the ARCHIE framework to collect system state and usability feedback data during human testing efforts in the wild.
 
-1. Add "ARCHIETestController" script to any game object in scene
+1. Copy the "config_settings.json" file to Assets > Resources and modify as necessary
+    * Current supported settings: config_test_period (value, denomination) and config_ids
+2. Add "ARCHIETestController" script to any game object in application scene
     * _**NOTE**_ - as of Aug. 2020, the default test controller only supports Vuforia.  More library-specific test controller samples coming soon (thumbs up)
-2. Modify controller script as necessary to fit into your application, as long as it maintains the following:
+3. Modify controller script as necessary to fit into your application, as long as it maintains the following:
     * Call base constructor with Firebase bucket name, settings file path, dummy email / password for authentication
     * "FeedbackRequested()" is called somewhere, with an appropriate reference to a 2D canvas (for the HUD)
     * "OnConfigSelected()" is implemented, and the results are handled in Unity's standard "Update()" method
-2. Add "SendToFB" script to (???), update to authenticate with your Firebase storage instance and upload to appropriate storage bucket
