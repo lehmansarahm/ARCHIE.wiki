@@ -2,6 +2,7 @@
 
 ARCHIE is a testing framework for mobile and wearable augmented reality applications, intended to assist researchers and developers in collecting user data from their test participants. 
 
+# Repository Overview
 Our GitHub repository contains the following:
 
 * ARCHIE Unity package
@@ -12,3 +13,8 @@ Our GitHub repository contains the following:
     * Android_Proto_Heavy_Mod
     * Android_Proto_Light
     * Android_Proto_Light_Mod
+
+# Publications
+Work using ARCHIE has been published in the following venues:
+
+* Sarah M. Lehman, Haibin Ling, and Chiu C. Tan. “ARCHIE: A User-Focused Framework for Testing Augmented Reality Applications in the Wild.” 2020 IEEE Conference on Virtual Reality and 3D User Interfaces (VR). IEEE, March 2020.
