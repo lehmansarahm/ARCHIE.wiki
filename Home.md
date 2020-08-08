@@ -31,4 +31,4 @@ Our GitHub repository contains the following:
 
 # Contact Us
 Questions or comments concerning the ARCHIE framework can be directed to:
-* **Sarah Lehman** at smlehman (at) temple (dot) edu
+* **Sarah Lehman**: smlehman (at) temple (dot) edu
