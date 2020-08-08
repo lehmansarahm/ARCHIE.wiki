@@ -14,7 +14,7 @@ First, you must establish your back-end environment with Firebase.  This is a on
     * [Cloud Functions](https://firebase.google.com/docs/functions/get-started) (... don't have to actually deploy anything yet ... will take care of this in another step)
 4. Download the [Firebase SDK for Unity](https://firebase.google.com/download/unity), and save to a convenient location on your computer
 5. Use the [installation method of your choice](https://firebase.google.com/docs/unity/setup#manual_installation) and import the following packages to your app:
-    * **Analytics**
+    * **Firebase App / Core** (if installing through Package Manager)
     * **Storage** (includes 'Authentication' by default)
     * **Functions**
 6. Install the [Firebase CLI tools](https://firebase.google.com/docs/cli) on your local machine
