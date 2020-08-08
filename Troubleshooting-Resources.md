@@ -7,3 +7,7 @@
 # Configuring Unity for iOS (Mac)
 
 * Etc.
+
+# Configuring Unity for Firebase (Mac)
+
+* Etc.
