@@ -3,8 +3,8 @@
 ### Android
 
 * Unity can't find JAVA_HOME:
-    * https://stackoverflow.com/questions/56722286/how-to-fix-java-home-environment-references-a-directory-in-unity3d
-    * https://stackoverflow.com/questions/22842743/how-to-set-java-home-environment-variable-on-mac-os-x-10-9
+    * Reset [Unity's JDK, Android SDK paths](https://stackoverflow.com/questions/56722286/how-to-fix-java-home-environment-references-a-directory-in-unity3d)
+    * Update local [JAVA_HOME environment variable](https://stackoverflow.com/questions/22842743/how-to-set-java-home-environment-variable-on-mac-os-x-10-9)
 
 ### iOS
 
