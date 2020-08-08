@@ -8,6 +8,11 @@ Etc.
 ### Use Cases
 Etc.
 
+# Publications
+Work using ARCHIE has been published in the following venues:
+
+* Sarah M. Lehman, Haibin Ling, and Chiu C. Tan. “ARCHIE: A User-Focused Framework for Testing Augmented Reality Applications in the Wild.” 2020 IEEE Conference on Virtual Reality and 3D User Interfaces (VR). IEEE, March 2020.
+
 # Repository Overview
 Our GitHub repository contains the following:
 
@@ -19,8 +24,3 @@ Our GitHub repository contains the following:
     * Android_Proto_Heavy_Mod
     * Android_Proto_Light
     * Android_Proto_Light_Mod
-
-# Publications
-Work using ARCHIE has been published in the following venues:
-
-* Sarah M. Lehman, Haibin Ling, and Chiu C. Tan. “ARCHIE: A User-Focused Framework for Testing Augmented Reality Applications in the Wild.” 2020 IEEE Conference on Virtual Reality and 3D User Interfaces (VR). IEEE, March 2020.
