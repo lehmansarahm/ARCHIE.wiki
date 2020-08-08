@@ -26,8 +26,7 @@ First, you must establish your back-end environment with Firebase.  This is a on
 The next step is importing the ARCHIE plugin to Unity and deploying the cloud functions to your Firebase environment.  **These scripts are all editable**, so each team can modify them if necessary.
 
 1. Download ARCHIE source code from GitHub
-2. Import ARCHIE plugin to Unity
-3. Deploy cloud functions to Firebase
+2. Deploy cloud functions to Firebase
     * Connect "cloud_functions" directory to your Firebase instance:
         * $ firebase login
         * $ firebase use --add
@@ -35,6 +34,11 @@ The next step is importing the ARCHIE plugin to Unity and deploying the cloud fu
     * Update "cloud_functions/index.js" if necessary to reflect additional processing logic
     * Export the updated function to Firebase
         * $ firebase deploy
+3. Import ARCHIE plugin to Unity
+    * Open Unity Package Manager
+    * Select "Add" (plus sign), then "Add package from disk"
+    * Navigate to ARCHIE source directory, then to "unity_package" directory
+    * Select "package.json", then click "Open"
 
 
 # Step 3:  Integrate App with ARCHIE Framework
