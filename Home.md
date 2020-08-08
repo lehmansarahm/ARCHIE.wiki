@@ -8,6 +8,10 @@ Etc.
 ### Use Cases
 Etc.
 
+### How-To Guides
+* Adding ARCHIE to an existing project
+* Running the ARCHIE sample apps
+
 # Publications
 Work using ARCHIE has been published in the following venues:
 
