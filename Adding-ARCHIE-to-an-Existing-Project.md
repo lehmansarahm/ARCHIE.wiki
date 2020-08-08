@@ -46,9 +46,10 @@ The final step incorporates your application into the ARCHIE framework to collec
 
 1. Copy the "config_settings.json" file to Assets > Resources and modify as necessary
     * Current supported settings: config_test_period (value, denomination) and config_ids
-2. Add "ARCHIETestController" script to any game object in application scene
+2. Create an **empty 2D UI canvas object** in your app scene, and add "ARCHIETestController" script to it
+    * The canvas object will be used to display the feedback form
     * _**NOTE**_ - as of Aug. 2020, the default test controller only supports Vuforia.  More library-specific test controller samples coming soon (thumbs up)
 3. Modify controller script as necessary to fit into your application, as long as it maintains the following:
     * Call base constructor with Firebase bucket name, settings file path, dummy email / password for authentication
-    * "FeedbackRequested()" is called somewhere, with an appropriate reference to a 2D canvas (for the HUD)
+    * "FeedbackRequested()" is called somewhere, with an appropriate reference to the empty 2D canvas 
     * "OnConfigSelected()" is implemented, and the results are handled in Unity's standard "Update()" method
