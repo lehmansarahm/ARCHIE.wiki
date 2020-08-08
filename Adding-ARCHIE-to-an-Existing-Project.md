@@ -22,7 +22,7 @@ First, you must establish your back-end environment with Firebase.  This is a on
 6. Install the [Firebase CLI tools](https://firebase.google.com/docs/cli) on your local machine
 
 
-# Step 2:  Deploy ARCHIE Plugin
+# Step 2:  Deploy ARCHIE Components
 The next step is importing the ARCHIE plugin to Unity and deploying the cloud functions to your Firebase environment.  **These scripts are all editable**, so each team can modify them if necessary.
 
 1. Download ARCHIE source code from GitHub
