@@ -11,6 +11,7 @@ Etc.
 ### How-To Guides
 * [Adding ARCHIE to an existing project](https://github.com/lehmansarahm/ARCHIE/wiki/Adding-ARCHIE-to-an-Existing-Project)
 * [Running the ARCHIE sample apps](https://github.com/lehmansarahm/ARCHIE/wiki/Running-the-ARCHIE-Samples)
+* [Troubleshooting resources and references](https://github.com/lehmansarahm/ARCHIE/wiki/Troubleshooting-Resources)
 
 # Publications
 Work using ARCHIE has been published in the following venues:
