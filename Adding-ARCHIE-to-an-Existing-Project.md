@@ -1,5 +1,7 @@
 This page describes how to set up ARCHIE for use in an existing project in Unity.
 
+> _**NOTE**_ - this set-up process has only been verified with Unity 2019.  The process BREAKS with Unity 2020.  Please adjust accordingly.
+
 # Step 1:  Initialize Firebase Environment
 First, you must establish your back-end environment with Firebase.  This is a one-time initialization phase.
 
