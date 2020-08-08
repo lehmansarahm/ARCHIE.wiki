@@ -12,7 +12,8 @@
 
 ### Firebase
 
-* Missing method: GooglePlayServices.UnityCompat.SetAndroidMinSDKVersion()
+* Missing method after importing package: GooglePlayServices.UnityCompat.SetAndroidMinSDKVersion()
+    * **Wait for import process to finish!**  (If this is the first Firebase package you've imported, Unity SHOULD ask if you want to add some additional package repositories, though it could take a minute or two for that window to show up)
     * https://github.com/firebase/quickstart-unity/issues/622
 
 # Issues with Firebase Back-end
