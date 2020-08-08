@@ -13,7 +13,7 @@
 ### Firebase
 
 * Missing method after importing package: GooglePlayServices.UnityCompat.SetAndroidMinSDKVersion()
-    * **Try downloading, importing the latest External Dependency Manager for Unity (EDM4U)**  [Link](https://github.com/googlesamples/unity-jar-resolver/raw/master/external-dependency-manager-latest.unitypackage)
+    * **Try downloading, importing the latest [External Dependency Manager for Unity (EDM4U)](https://github.com/googlesamples/unity-jar-resolver/raw/master/external-dependency-manager-latest.unitypackage)**
     * https://github.com/firebase/quickstart-unity/issues/622
 
 # Issues with Firebase Back-end
