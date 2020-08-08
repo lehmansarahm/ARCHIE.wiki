@@ -2,6 +2,12 @@
 
 ARCHIE is a testing framework for mobile and wearable augmented reality applications, intended to assist researchers and developers in collecting user data from their test participants. 
 
+### Features and Benefits
+Etc.
+
+### Use Cases
+Etc.
+
 # Repository Overview
 Our GitHub repository contains the following:
 
