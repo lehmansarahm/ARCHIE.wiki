@@ -1,26 +1,41 @@
-* Add Firebase SDK to Unity
-* Download the Firebase SDK for Unity
-Import the following packages into your app environment:
-https://firebase.google.com/docs/unity/setup#manual_installation
-Storage (includes Auth by default)
-Create ARCHIE project on Firebase (only if doesn't already exist)
-Set up new Unity project in Firebase with your app's bundle ID
-Ensure that you have at least the "Blaze" tier payment plan (will not work for free tier)
-Enable the following products for your project on the Firebase console:
-Authentication: https://firebase.google.com/docs/auth/unity/start
-Storage: https://firebase.google.com/docs/storage/unity/start
-Cloud Functions: https://firebase.google.com/docs/functions/get-started
-Don't have to actually deploy anything yet ... will take care of this in another step
-Install Firebase CLI tools: https://firebase.google.com/docs/cli
-Deploy ARCHIE cloud function
-Connect "cloud_functions" directory to your Firebase instance:
-$ firebase login
-$ firebase use --add
-$ firebase --project <alias_or_project_id>
-Update "exports.processImage" in "cloud_functions/index.js" to point to your server instance
-Export the updated function to Firebase
-$ firebase deploy
-Adding ARCHIE to Unity
-Import ARCHIE package to Unity
-Add "AppController" script to camera
-Add "SendToFB" script to (???), update to authenticate with your Firebase storage instance and upload to appropriate storage bucket
+This page describes how to set up ARCHIE for use in an existing project in Unity.
+
+# Step 1:  Initialize Firebase Environment
+First, you must establish your back-end environment with Firebase.  This is a one-time initialization phase.
+
+1. Create a Firebase account and register for 'Blaze' level membership, if you don't already have it
+2. Review the documentation to [add Firebase to your project](https://firebase.google.com/docs/unity/setup) 
+    * Create a Firebase project
+    * Register your app with Firebase
+    * Add Firebase config files to Unity project
+3. Enable the following functions in the Firebase console:
+    * [Authentication](https://firebase.google.com/docs/auth/unity/start)
+    * [Storage](https://firebase.google.com/docs/storage/unity/start)
+    * [Cloud Functions](https://firebase.google.com/docs/functions/get-started) (... don't have to actually deploy anything yet ... will take care of this in another step)
+4. Download the [Firebase SDK for Unity](https://firebase.google.com/download/unity), and save to a convenient location on your computer
+5. Use the [installation method of your choice](https://firebase.google.com/docs/unity/setup#manual_installation) and import the following packages to your app:
+    * **Storage** (includes 'Authentication' by default)
+    * **Functions**
+6. Install the [Firebase CLI tools](https://firebase.google.com/docs/cli) on your local machine
+
+
+# Step 2:  Deploy ARCHIE Plugin
+The next step is importing the ARCHIE plugin to Unity and deploying the cloud functions to your Firebase environment.  **These scripts are all editable**, so each team can modify them if necessary.
+
+1. Download ARCHIE source code from GitHub
+2. Import ARCHIE plugin to Unity
+3. Deploy cloud functions to Firebase
+    * Connect "cloud_functions" directory to your Firebase instance:
+        * $ firebase login
+        * $ firebase use --add
+        * $ firebase --project <alias_or_project_id>
+    * Update "cloud_functions/index.js" if necessary to reflect additional processing logic
+    * Export the updated function to Firebase
+        * $ firebase deploy
+
+
+# Step 3:  Integrate App with ARCHIE Framework
+The final step incorporates your application into the ARCHIE framework to collect system state and usability feedback data during human testing efforts in the wild.
+
+1. Add "AppController" script to camera
+2. Add "SendToFB" script to (???), update to authenticate with your Firebase storage instance and upload to appropriate storage bucket
