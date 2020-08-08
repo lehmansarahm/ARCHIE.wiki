@@ -1,14 +1,15 @@
-What is ARCHIE?
+# What is ARCHIE?
 
 ARCHIE is a testing framework for mobile and wearable augmented reality applications, intended to assist researchers and developers in collecting user data from their test participants. This repository contains the following:
 
-ARCHIE Unity Package
-ARCHIE pipeline resources (Firebase Cloud Function scripts, back-end server scripts)
-Sample applications
-Updating Your App to Use ARCHIE
+* ARCHIE Unity Package
+* ARCHIE pipeline resources (Firebase Cloud Function scripts, back-end server scripts)
+* Sample applications
 
-Add Firebase SDK to Unity
-Download the Firebase SDK for Unity
+# Updating Your App to Use ARCHIE
+
+* Add Firebase SDK to Unity
+* Download the Firebase SDK for Unity
 Import the following packages into your app environment:
 https://firebase.google.com/docs/unity/setup#manual_installation
 Storage (includes Auth by default)
